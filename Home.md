@@ -26,8 +26,7 @@ Integration with Continuous Integration tools (Hudson + Selenium Grid).
 
 Install [Node.js|http://nodejs.org/]
 
-{code:JavaScript}
-// Mac OS X
+`// Mac OS X
 // Use the Macintosh Installer on the Node.js website (e.g., node-v0.8.6.pkg)
 
 // Linux RHEL
