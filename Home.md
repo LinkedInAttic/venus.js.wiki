@@ -58,12 +58,11 @@ If the `\-n` option is passed to the `exec` command, a PhantomJS browser is laun
 
 If the `\-n` option is not passed to the `exec` command, copy the URL from the console to any browser to run the unit test.
 
-Usage: `bin/venus exec \[options\]`
-
-|| Option || Description ||
-| \-n, \--phantom | Use PhantomJS client to run browser tests |
-| \-t, \--test | Comma separated string of tests to run |
-
+	Usage: bin/venus exec \[options\]
+	
+	| \-n, \--phantom | Use PhantomJS client to run browser tests |
+	| \-t, \--test | Comma separated string of tests to run |
+	
 h2. Overview
 
 We will give an overview of the code base
