@@ -43,14 +43,14 @@ Clone the Venus repository from GitHub
 
 
 Install Node.js packages
-  cd venus
-  npm install
-
+	cd venus
+	npm install
+	
 ## Running Unit Tests
 
 To run a unit test locally using PhantomJS, use the following command from the Venus directory:
 
-  bin/venus exec -t path/to/test/foo.js -n
+	bin/venus exec -t path/to/test/foo.js -n
 
 Socket.IO is started to handle communication between the client and server. An executor is created to run the unit test on the browser.
 
@@ -141,6 +141,6 @@ If you run into issues with Node.js version, make sure to update Node.js:
 
 If you run into issues with phantonjs-node, run the following commands inside the Venus directory
 
-  git submodule init
-  git submodule update
-  
+	git submodule init
+	git submodule update
+	  
