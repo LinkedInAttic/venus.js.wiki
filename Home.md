@@ -54,14 +54,14 @@ To run a unit test locally using PhantomJS, use the following command from the V
 
 Socket.IO is started to handle communication between the client and server. An executor is created to run the unit test on the browser.
 
-If the `\-n` option is passed to the `exec` command, a PhantomJS browser is launched locally to run the unit test.
+If the `-n` option is passed to the `exec` command, a PhantomJS browser is launched locally to run the unit test.
 
-If the `\-n` option is not passed to the `exec` command, copy the URL from the console to any browser to run the unit test.
+If the `-n` option is not passed to the `exec` command, copy the URL from the console to any browser to run the unit test.
 
-	Usage: bin/venus exec \[options\]
+	Usage: bin/venus exec [options]
 	
-	| \-n, \--phantom | Use PhantomJS client to run browser tests |
-	| \-t, \--test | Comma separated string of tests to run |
+	  -n, --phantom  Use PhantomJS client to run browser tests
+	  -t, --test  Comma separated string of tests to run
 	
 h2. Overview
 
