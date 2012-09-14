@@ -1,4 +1,4 @@
-h2. Background
+## Background
 
 Venus is a testing tool for JavaScript (JS), which simplifies running unit tests.
 
@@ -6,13 +6,13 @@ When you are developing a browser-based project in JS, you'll want to create uni
 
 Rather than create an entirely new testing library, we set out to create a tool to make it easier for you to work with an existing library.
 
-h3. Pains of running unit tests
+### Pains of running unit tests
 
 Generating and running the test fixture page is often a manual process (e.g, defining library, dependencies, code want to test, some initialization code).
 
 There is often no easy way to integrate running tests from an IDE, since there is no command line output from running the test.
 
-h3. Venus comes to the rescue
+### Venus comes to the rescue
 
 Use simple annotations in your tests to specify which testing library you want to use, the file you are testing, other file dependencies, and a test fixture page template.
 
@@ -22,7 +22,7 @@ Run your tests from the command line in multiple browsers (running locally or re
 
 Integration with Continuous Integration tools (Hudson + Selenium Grid).
 
-h2. Setup
+## Setup
 
 Install [Node.js|http://nodejs.org/]
 
@@ -49,7 +49,7 @@ Install Node.js packages
 npm install
 {code}
 
-h2. Running Unit Tests
+## Running Unit Tests
 
 To run a unit test locally using PhantomJS, use the following command from the Venus directory:
 {code:JavaScript}
@@ -118,7 +118,7 @@ Can use following annotations at the top of the test file:
 * @venus-template => test fixture template (uses default test fixture template if not defined)
 * @venus-include  => JS file to include with test (create @venus-include for each JS file)
 
-h2. Easter Egg
+## Easter Egg
 
 We use the i18n and locale node packages to define the language for Venus console output:
 
@@ -128,24 +128,21 @@ bin/venus exec -l pirate  \\ Pirate Speak
 {code}
 
 
-h2. Selenium Grid/Continuous Integration (Hudson)
-
-Super grid is LinkedIn's interpretation of selenium grid that will allow Venus to run unit tests remotely.
+## Selenium Grid/Continuous Integration (Hudson)
 
 Selenium grid allows your to write regular selenium scripts to define a unit test on a specified browser and URL. You are able to send requests to a controller server that is responsible to get a VM up and running with a URL you define. It basically acts like a black box to run unit tests.
 
 The former approach was to host our own browsers on a server. Connections to the server where not consistent which led to it not being manageable and scalable.
 
-An integration between Venus and super grid will help with pre and post commits.
+An integration between Venus and selenium grid will support continuous integration environments.
 
-h2. What's Next
+## What's Next
 
-* Build adapters for QUnit and Jasmine
+* Build adapters for Jasmine
 * Work on selenium integration to run tests remotely
 * Add different format for test results
-* Have unit tests running in PCS/PCL
 
-h2. Known Issues
+## Known Issues
 
 If you run into issues with Node.js version, make sure to update Node.js:
 
@@ -154,17 +151,3 @@ If you run into issues with phantonjs-node, run the following commands inside th
 git submodule init
 git submodule update
 {code}
-
-The following warning occurs due to new versions of certain node packages (e.g, express):
-{code:JavaScript}
-Warning: express.createServer() is deprecated, express
-applications no longer inherit from http.Server,
-please use:
-
-  var express = require("express");
-  var app = express();
-
-  - simply replace all occurences of "express.createServer()" with "express()"
-{code}
-
-All you have to do is simply replace all occurences of {{express.createServer()}} with {{express()}} in the Venus project directory. However, a GitHub issue will be created to the resolve issue.
