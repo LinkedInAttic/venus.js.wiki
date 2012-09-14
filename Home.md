@@ -24,7 +24,7 @@ Integration with Continuous Integration tools (Hudson + Selenium Grid).
 
 ## Setup
 
-Install [Node.js|http://nodejs.org/]
+[Install Node.js](http://nodejs.org)
 
 	// Mac OS X
 	// Use the Macintosh Installer on the Node.js website (e.g., node-v0.8.6.pkg)
@@ -43,24 +43,22 @@ Clone the Venus repository from GitHub
 
 
 Install Node.js packages
-{code:JavaScript}
-npm install
-{code}
+  cd venus
+  npm install
 
 ## Running Unit Tests
 
 To run a unit test locally using PhantomJS, use the following command from the Venus directory:
-{code:JavaScript}
-bin/venus exec -t path/to/test/foo.js -n
-{code}
+
+  bin/venus exec -t path/to/test/foo.js -n
 
 Socket.IO is started to handle communication between the client and server. An executor is created to run the unit test on the browser.
 
-If the {{\-n}} option is passed to the {{exec}} command, a PhantomJS browser is launched locally to run the unit test.
+If the `\-n` option is passed to the `exec` command, a PhantomJS browser is launched locally to run the unit test.
 
-If the {{\-n}} option is not passed to the {{exec}} command, copy the URL from the console to any browser to run the unit test.
+If the `\-n` option is not passed to the `exec` command, copy the URL from the console to any browser to run the unit test.
 
-Usage: {{bin/venus exec \[options\]}}
+Usage: `bin/venus exec \[options\]`
 
 || Option || Description ||
 | \-n, \--phantom | Use PhantomJS client to run browser tests |
@@ -77,29 +75,29 @@ It then calls {{app.run()}} with the command line arguments as it's parameter
 
 *Venus.js*
 
-{{run()}}
-It passes command line arguments to {{init()}}
+`run()`
+It passes command line arguments to `init()`
 
-{{init()}}
+`init()`
 Defines commands and options that can be used with Venus via commander.js
 commander.js is also used to parse command line arguments
-When {{exec}} is passed a command line argument, {{startExecutor()}} is called
+When `exec` is passed a command line argument, `startExecutor()` is called
 
-{{startExecutor()}}
+`startExecutor()`
 Checks if overlord URL is defined (similar to InsFrame master/slave configuration)
-Calls {{executor.start()}}
+Calls `executor.start()`
 
 *lib/executor.js*
 
-{{start()}}
-Creates a new instance of Executor and calls {{init()}}
+`start()`
+Creates a new instance of Executor and calls `init()`
 
-{{init()}}
-Calls {{initEnvironment()}} to set up application environment by creating HTTP server and defining directory paths for files/dependencies
+`init()`
+Calls `initEnvironment()` to set up application environment by creating HTTP server and defining directory paths for files/dependencies
 Creates test groups of all unit tests passed in as command line arguments
 Checks if overlord and PhantomJS are defined
-Calls {{initRoutes()}} to define routes via Express (executor assigns id to every test case that is loaded starting at 1 and auto increments)
-Calls {{start()}} to find open port for executor to run on
+Calls `initRoutes()` to define routes via Express (executor assigns id to every test case that is loaded starting at 1 and auto increments)
+Calls `start()` to find open port for executor to run on
 Executor runs unit tests one by one
 
 *.venus directory*
@@ -119,14 +117,11 @@ Can use following annotations at the top of the test file:
 ## Easter Egg
 
 We use the i18n and locale node packages to define the language for Venus console output:
+  
+  bin/venus exec -l en      \\ English
+  bin/venus exec -l pirate  \\ Pirate Speak
 
-{code:JavaScript}
-bin/venus exec -l en      \\ English
-bin/venus exec -l pirate  \\ Pirate Speak
-{code}
-
-
-## Selenium Grid/Continuous Integration (Hudson)
+## Selenium Grid/Continuous Integration (Continuous Integration)
 
 Selenium grid allows your to write regular selenium scripts to define a unit test on a specified browser and URL. You are able to send requests to a controller server that is responsible to get a VM up and running with a URL you define. It basically acts like a black box to run unit tests.
 
@@ -145,7 +140,7 @@ An integration between Venus and selenium grid will support continuous integrati
 If you run into issues with Node.js version, make sure to update Node.js:
 
 If you run into issues with phantonjs-node, run the following commands inside the Venus directory
-{code:JavaScript}
-git submodule init
-git submodule update
-{code}
+
+  git submodule init
+  git submodule update
+  
