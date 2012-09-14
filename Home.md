@@ -26,21 +26,21 @@ Integration with Continuous Integration tools (Hudson + Selenium Grid).
 
 Install [Node.js|http://nodejs.org/]
 
-// Mac OS X
-// Use the Macintosh Installer on the Node.js website (e.g., node-v0.8.6.pkg)
-
-// Linux RHEL
-// Download source code from Node.js website (e.g., node-v0.8.6.tar.gz)
-tar -zxf node-v0.8.6.tar.gz
-cd node-v0.8.6
-./configure
-make
-sudo make install
+	// Mac OS X
+	// Use the Macintosh Installer on the Node.js website (e.g., node-v0.8.6.pkg)
+	
+	// Linux RHEL
+	// Download source code from Node.js website (e.g., node-v0.8.6.tar.gz)
+	tar -zxf node-v0.8.6.tar.gz
+	cd node-v0.8.6
+	./configure
+	make
+	sudo make install
 
 Clone the Venus repository from GitHub
 
-git clone git@github.com:sethmcl/venus.git
-{code}
+	git clone git@github.com:sethmcl/venus.git
+
 
 Install Node.js packages
 {code:JavaScript}
