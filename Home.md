@@ -117,9 +117,9 @@ Can use following annotations at the top of the test file:
 
 We use the i18n and locale node packages to define the language for Venus console output:
   
-  bin/venus exec -l en      \\ English
-  bin/venus exec -l pirate  \\ Pirate Speak
-
+	bin/venus exec -l en      \\ English
+	bin/venus exec -l pirate  \\ Pirate Speak
+	
 ## Selenium Grid/Continuous Integration (Continuous Integration)
 
 Selenium grid allows your to write regular selenium scripts to define a unit test on a specified browser and URL. You are able to send requests to a controller server that is responsible to get a VM up and running with a URL you define. It basically acts like a black box to run unit tests.
