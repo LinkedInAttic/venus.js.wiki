@@ -1,21 +1,21 @@
 ## 11/19/2013
 Aiming for version 1.0 release by end of year -- issues have been marked.
 
-### Issues closed last week
-[#71](https://api.github.com/repos/sethmcl/venus/issues/71) Create project page
-[#69](https://api.github.com/repos/sethmcl/venus/issues/69) Add example test cases / specs
-[#12](https://api.github.com/repos/sethmcl/venus/issues/12) Implement adaptor for Jasmine
-[#30](https://api.github.com/repos/sethmcl/venus/issues/30) express.createServer() is deprecated
-[#35](https://api.github.com/repos/sethmcl/venus/issues/35) Travis CI integration
-[#36](https://api.github.com/repos/sethmcl/venus/issues/36) Dust Partial Support
-[#38](https://api.github.com/repos/sethmcl/venus/issues/38) IE and FF 3.6 don't fire the window.venus.done event
-[#11](https://api.github.com/repos/sethmcl/venus/issues/11) Modify test harness page to isolate test code
-[#8](https://api.github.com/repos/sethmcl/venus/issues/8) Force Executor server to pick an open port
-[#43](https://api.github.com/repos/sethmcl/venus/issues/43) Document the available venus annotations
-[#41](https://api.github.com/repos/sethmcl/venus/issues/41) Sample Mocha tests are no longer working
-[#9](https://api.github.com/repos/sethmcl/venus/issues/9) Create install script to install PhantomJS
-[#52](https://api.github.com/repos/sethmcl/venus/issues/52) Get venus working with NPM
-[#84](https://api.github.com/repos/sethmcl/venus/issues/84) Add venus init command
+### 14 Issues closed last week
+* [#71](https://api.github.com/repos/sethmcl/venus/issues/71) Create project page
+* [#69](https://api.github.com/repos/sethmcl/venus/issues/69) Add example test cases / specs
+* [#12](https://api.github.com/repos/sethmcl/venus/issues/12) Implement adaptor for Jasmine
+* [#30](https://api.github.com/repos/sethmcl/venus/issues/30) express.createServer() is deprecated
+* [#35](https://api.github.com/repos/sethmcl/venus/issues/35) Travis CI integration
+* [#36](https://api.github.com/repos/sethmcl/venus/issues/36) Dust Partial Support
+* [#38](https://api.github.com/repos/sethmcl/venus/issues/38) IE and FF 3.6 don't fire the window.venus.done event
+* [#11](https://api.github.com/repos/sethmcl/venus/issues/11) Modify test harness page to isolate test code
+* [#8](https://api.github.com/repos/sethmcl/venus/issues/8) Force Executor server to pick an open port
+* [#43](https://api.github.com/repos/sethmcl/venus/issues/43) Document the available venus annotations
+* [#41](https://api.github.com/repos/sethmcl/venus/issues/41) Sample Mocha tests are no longer working
+* [#9](https://api.github.com/repos/sethmcl/venus/issues/9) Create install script to install PhantomJS
+* [#52](https://api.github.com/repos/sethmcl/venus/issues/52) Get venus working with NPM
+* [#84](https://api.github.com/repos/sethmcl/venus/issues/84) Add venus init command
 
 ### Seth
 * Moving sample tests to new `examples` folder, under project root
