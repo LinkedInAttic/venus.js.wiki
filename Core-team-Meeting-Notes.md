@@ -17,12 +17,12 @@ Aiming for version 1.0 release by end of year -- issues have been marked.
 * [#52](https://api.github.com/repos/sethmcl/venus/issues/52) Get venus working with NPM
 * [#84](https://api.github.com/repos/sethmcl/venus/issues/84) Add venus init command
 
-### Seth
+### @sethmcl
 * Moving sample tests to new `examples` folder, under project root
 * Created Jasmine adaptor, needed by DustJS
 * Created github project page (http://sethmcl.github.com/venus)
 
-### Ryan Cruz
+### @ryanone
 * Working on injectjs integration:
 ** Migrating an existing test suite file to use Venus annotations
 * Next steps are to e-mail Inject team to work on setting best practices for using Venus
@@ -30,9 +30,9 @@ Aiming for version 1.0 release by end of year -- issues have been marked.
 ### Scott P.
 * Will look in to making the Phantom UAC able to self close when tests finish running
 
-### Asa
+### @asakusuma
 * Working on Selenium integration, learning APIs
 
-### Roel
+### @roelrz
 * Working on annotation with docco, hope to finish this week
 * Won't check in documentation output, but will create build script for generating documentation
