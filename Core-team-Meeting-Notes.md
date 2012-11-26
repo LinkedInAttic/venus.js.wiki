@@ -1,5 +1,4 @@
 
-
 <a name="11/26/2012"></a>
 ## 11/26/2012
 
@@ -18,6 +17,7 @@
 
 ### @sethmcl
 * Bug fixing, new features, and documentation
+* Worked closely with Dust and Mobile teams
 
 ### @asakusuma
 * LI LiX front-end now has venus tests for DSLs
