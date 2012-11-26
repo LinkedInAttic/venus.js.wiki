@@ -1,5 +1,38 @@
-<a name="11/19/2013"></a>
-## 11/19/2013
+
+
+<a name="11/26/2012"></a>
+## 11/26/2012
+
+### 10 Issues closed last week
+
+* [#86](https://api.github.com/repos/sethmcl/venus/issues/86) @venus-include filenames containing dashes does not work
+* [#88](https://api.github.com/repos/sethmcl/venus/issues/88) Clean up test harness templates
+* [#89](https://api.github.com/repos/sethmcl/venus/issues/89) Allow HTML fixture file to be referenced relative to test file
+* [#91](https://api.github.com/repos/sethmcl/venus/issues/91) Add more complex spec example using mocha and AJAX
+* [#93](https://api.github.com/repos/sethmcl/venus/issues/93) Print test URLs on startup
+* [#80](https://api.github.com/repos/sethmcl/venus/issues/80) (PR) Fixed Venus adapter failure status bug for suites with multiple tests
+* [#87](https://api.github.com/repos/sethmcl/venus/issues/87) (PR) Allow test include paths to contain dashes
+* [#92](https://api.github.com/repos/sethmcl/venus/issues/92) (PR) Adding a new, more complex sample spec.
+* [#85](https://api.github.com/repos/sethmcl/venus/issues/85) (PR) venus init command
+* [#90](https://api.github.com/repos/sethmcl/venus/issues/90) (PR) Relative Paths in test fixtures
+
+### @sethmcl
+* Bug fixing, new features, and documentation
+
+### @asakusuma
+* LI LiX front-end now has venus tests for DSLs
+
+### @roelrz
+* Worked on docco scripts for code annotation
+
+### @ryanone
+* Still working on injectJS integration
+
+### Scott P.
+* No update
+
+<a name="11/19/2012"></a>
+## 11/19/2012
 Aiming for version 1.0 release by end of year -- issues have been marked.
 
 ### 14 Issues closed last week
