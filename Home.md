@@ -50,15 +50,15 @@ Install Node.js packages
 
 To run a unit test locally using PhantomJS, use the following command from the Venus directory:
 
-	bin/venus exec -t path/to/test/foo.js -n
+	bin/venus run -t path/to/test/foo.js -n
 
 Socket.IO is started to handle communication between the client and server. An executor is created to run the unit test on the browser.
 
-If the `-n` option is passed to the `exec` command, a PhantomJS browser is launched locally to run the unit test.
+If the `-n` option is passed to the `run` command, a PhantomJS browser is launched locally to run the unit test.
 
-If the `-n` option is not passed to the `exec` command, copy the URL from the console to any browser to run the unit test.
+If the `-n` option is not passed to the `run` command, copy the URL from the console to any browser to run the unit test.
 
-	Usage: bin/venus exec [options]
+	Usage: bin/venus run [options]
 	
 	  -n, --phantom  Use PhantomJS client to run browser tests
 	  -t, --test  Comma separated string of tests to run
@@ -80,7 +80,7 @@ It passes command line arguments to `init()`
 `init()`
 Defines commands and options that can be used with Venus via commander.js
 commander.js is also used to parse command line arguments
-When `exec` is passed a command line argument, `startExecutor()` is called
+When `run` is passed a command line argument, `startExecutor()` is called
 
 `startExecutor()`
 Checks if overlord URL is defined (similar to InsFrame master/slave configuration)
@@ -117,8 +117,8 @@ Can use following annotations at the top of the test file:
 
 We use the i18n and locale node packages to define the language for Venus console output:
   
-	bin/venus exec -l en      \\ English
-	bin/venus exec -l pirate  \\ Pirate Speak
+	bin/venus run -l en      \\ English
+	bin/venus run -l pirate  \\ Pirate Speak
 	
 ## Selenium Grid/Continuous Integration (Continuous Integration)
 
