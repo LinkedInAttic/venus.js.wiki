@@ -1,3 +1,21 @@
+<a name="12/3/2012"></a>
+## 12/3/2012
+
+No meeting this week because Seth was on vacation. Progress from last week below.
+
+### 10 Issues closed last week
+
+* [#14](https://api.github.com/repos/venusjs/venus/issues/14) Implement socket.io connection between test harness page and executor server
+* [#79](https://api.github.com/repos/venusjs/venus/issues/79) Support multiple include files with same name
+* [#95](https://api.github.com/repos/venusjs/venus/issues/95) (PR) Issue 53 - Annotate the Venus source code
+* [#101](https://api.github.com/repos/venusjs/venus/issues/101) (PR) Renaming example files to be consistent
+* [#100](https://api.github.com/repos/venusjs/venus/issues/100) (PR) Brief install guide
+* [#99](https://api.github.com/repos/venusjs/venus/issues/99) (PR) Modifying filenames of all @venus-includes to reflect path structure.
+* [#98](https://api.github.com/repos/venusjs/venus/issues/98) (PR) Re-enable killing Venus after test results are printed on CLI.
+* [#54](https://api.github.com/repos/venusjs/venus/issues/54) (PR) Added socket.io support for the test results.
+* [#97](https://api.github.com/repos/venusjs/venus/issues/97) (PR) Support for @venus-includes with same filenames (but different paths)
+* [#96](https://api.github.com/repos/venusjs/venus/issues/96) (PR) Fix for issue #14
+
 
 <a name="11/26/2012"></a>
 ## 11/26/2012
