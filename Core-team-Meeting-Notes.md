@@ -1,7 +1,8 @@
-Venus
 
 <a name="12/12/2012"></a>
 ## 12/12/2012
+
+Inject tests are working! Selenium Grid is supported!
 
 ### 7 issues closed this week
 
@@ -12,8 +13,6 @@ Venus
 * [#104](https://api.github.com/repos/venusjs/venus/issues/104) (PR) Fix for broken socket.io connection between client and executor
 * [#103](https://api.github.com/repos/venusjs/venus/issues/103) (PR) Selenium Integration
 * [#68](https://api.github.com/repos/venusjs/venus/issues/68) (PR) A few changes to make Lu work with Venus
-
-Inject tests are working.
 
 ### @ryanone
 * Ryan ported the inject qunit tests from HTML to js files with venus annotations.
