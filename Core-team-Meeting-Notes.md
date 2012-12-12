@@ -3,6 +3,8 @@ Venus
 <a name="12/12/2012"></a>
 ## 12/12/2012
 
+### 7 issues closed this week
+
 * [#29](https://api.github.com/repos/venusjs/venus/issues/29) Fix socket.io issues for test fixture page --> server communication
 * [#102](https://api.github.com/repos/venusjs/venus/issues/102) Cannot run multiple test files from the command line
 * [#106](https://api.github.com/repos/venusjs/venus/issues/106) (PR) Fix test failures
@@ -10,6 +12,24 @@ Venus
 * [#104](https://api.github.com/repos/venusjs/venus/issues/104) (PR) Fix for broken socket.io connection between client and executor
 * [#103](https://api.github.com/repos/venusjs/venus/issues/103) (PR) Selenium Integration
 * [#68](https://api.github.com/repos/venusjs/venus/issues/68) (PR) A few changes to make Lu work with Venus
+
+Inject tests are working.
+
+### @ryanone
+* Ryan ported the inject qunit tests from HTML to js files with venus annotations.
+* He will e-mail inject team to see if there are any more requests, and then send a pull request to the inject project.
+
+### @roelramirez
+
+* Working on more detailed documentation, tutorials, and contributor guide (for open source project site).
+
+### @asakusuma
+
+* Has been investigating casper to see if we can do any sort of integration with Venus
+
+### @sethmcl
+
+* Implemented Selenium Grid integration. Working on PCL and Lu next week.
 
 <a name="12/3/2012"></a>
 ## 12/3/2012
