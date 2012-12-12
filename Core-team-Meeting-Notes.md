@@ -1,3 +1,16 @@
+Venus
+
+<a name="12/12/2012"></a>
+## 12/12/2012
+
+* [#29](https://api.github.com/repos/venusjs/venus/issues/29) Fix socket.io issues for test fixture page --> server communication
+* [#102](https://api.github.com/repos/venusjs/venus/issues/102) Cannot run multiple test files from the command line
+* [#106](https://api.github.com/repos/venusjs/venus/issues/106) (PR) Fix test failures
+* [#105](https://api.github.com/repos/venusjs/venus/issues/105) (PR) Venus now returns proper exit codes
+* [#104](https://api.github.com/repos/venusjs/venus/issues/104) (PR) Fix for broken socket.io connection between client and executor
+* [#103](https://api.github.com/repos/venusjs/venus/issues/103) (PR) Selenium Integration
+* [#68](https://api.github.com/repos/venusjs/venus/issues/68) (PR) A few changes to make Lu work with Venus
+
 <a name="12/3/2012"></a>
 ## 12/3/2012
 
