@@ -1,3 +1,26 @@
+<a name="12/17/2012"></a>
+## 12/17/2012
+
+(internal) Venus is running in PCL now
+
+### 1 issues closed this week
+
+* [#108](https://api.github.com/repos/venusjs/venus/issues/108) (PR) Add {host} and {port} template variables to the test harness template.
+
+### @asakusuma
+
+* Still working on casper integration. Thought is to let a test opt in to casper with `@venus-type casper` annotation
+
+### @sethmcl
+
+* Got Venus turned on in PCL (hurrah)
+* Worked on Lu integration but still some outstanding issues. Seems that not all Lu tests are currently passing, so it has been challenging to determine what is a venus problem and what is a Lu test problem.
+
+### @ryanone
+* No update
+
+### @roelramirez
+* No update
 
 <a name="12/12/2012"></a>
 ## 12/12/2012
