@@ -1,7 +1,7 @@
 <a name="12/17/2012"></a>
 ## 12/17/2012
 
-(internal) Venus is running in PCL now
+Venus is running in PCL now...Casper support is coming soon
 
 ### 1 issues closed this week
 
