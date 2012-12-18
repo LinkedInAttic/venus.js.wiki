@@ -17,7 +17,7 @@ Venus is running in PCL now...Casper support is coming soon
 * Worked on Lu integration but still some outstanding issues. Seems that not all Lu tests are currently passing, so it has been challenging to determine what is a venus problem and what is a Lu test problem.
 
 ### @ryanone
-* No update
+* Working through Travis CI integration, needed by InjectJS (issue #66)
 
 ### @roelramirez
 * No update
