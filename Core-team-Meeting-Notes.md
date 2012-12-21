@@ -20,7 +20,7 @@ Venus is running in PCL now...Casper support is coming soon
 * Working through Travis CI integration, needed by InjectJS (issue #66)
 
 ### @roelramirez
-* No update
+* Working on tutorials and public contributor guide
 
 <a name="12/12/2012"></a>
 ## 12/12/2012
