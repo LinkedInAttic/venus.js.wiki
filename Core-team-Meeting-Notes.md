@@ -1,7 +1,7 @@
 <a name="1/21/2013"></a>
 ## 1/21/2013
 
-Venus is running in PCL now...Casper support is coming soon
+Venus 1.0 release has been cut. Code coverage is major feature planned for 1.1.
 
 ### 27 issues closed since last update
 
