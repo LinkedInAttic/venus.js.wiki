@@ -3,6 +3,49 @@
 
 Venus is running in PCL now...Casper support is coming soon
 
+### 27 issues closed since last update
+
+* [#37](https://api.github.com/repos/venusjs/venus/issues/37) Run Lu unit tests
+* [#45](https://api.github.com/repos/venusjs/venus/issues/45) Selenium Grid UAC
+* [#53](https://api.github.com/repos/venusjs/venus/issues/53) Annotate the Venus source code
+* [#64](https://api.github.com/repos/venusjs/venus/issues/64) PhantomJS 1.7 compat
+* [#66](https://api.github.com/repos/venusjs/venus/issues/66) Run inject.js unit tests
+* [#70](https://api.github.com/repos/venusjs/venus/issues/70) Run Dust unit tests
+* [#75](https://api.github.com/repos/venusjs/venus/issues/75) Improve Phantom UAC
+* [#76](https://api.github.com/repos/venusjs/venus/issues/76) Allow user to specify path to PhantomJS
+* [#114](https://api.github.com/repos/venusjs/venus/issues/114) Show usage info if invalid command line args are specified
+* [#120](https://api.github.com/repos/venusjs/venus/issues/120) Reduce repo size by purging old binary files
+* [#124](https://api.github.com/repos/venusjs/venus/issues/124) Namespace Venus app paths in executor server
+* [#129](https://api.github.com/repos/venusjs/venus/issues/129) (PR) Unit tests for routes functionality
+* [#113](https://api.github.com/repos/venusjs/venus/issues/113) (PR) Added tests to see if docco and Pygments is installed before trying to generate documentation
+* [#111](https://api.github.com/repos/venusjs/venus/issues/111) (PR) Now compatible with PhantomJS 1.7.
+* [#122](https://api.github.com/repos/venusjs/venus/issues/122) (PR) Updating the readme
+* [#121](https://api.github.com/repos/venusjs/venus/issues/121) (PR) Improving PhantomUAC test
+* [#123](https://api.github.com/repos/venusjs/venus/issues/123) (PR) Small readme tweak
+* [#119](https://api.github.com/repos/venusjs/venus/issues/119) (PR) Updating version of phantomjs-please dependency
+* [#117](https://api.github.com/repos/venusjs/venus/issues/117) (PR) Absolute paths to tests
+* [#128](https://api.github.com/repos/venusjs/venus/issues/128) (PR) Executor testability
+* [#127](https://api.github.com/repos/venusjs/venus/issues/127) (PR) Allow custom routes specified through config
+* [#112](https://api.github.com/repos/venusjs/venus/issues/112) (PR) Add Casper Examples
+* [#125](https://api.github.com/repos/venusjs/venus/issues/125) (PR) Fixes issue #124, namespace URL path to Venus resources.
+* [#116](https://api.github.com/repos/venusjs/venus/issues/116) (PR) Removing dead overlord code
+* [#118](https://api.github.com/repos/venusjs/venus/issues/118) (PR) Fix phantom UAC issue
+* [#110](https://api.github.com/repos/venusjs/venus/issues/110) (PR) Basic CasperJS Integration
+* [#115](https://api.github.com/repos/venusjs/venus/issues/115) (PR) Fixes issue #114.
+
+### @asakusuma
+
+### @sethmcl
+
+### @ryanone
+
+### @roelramirez
+
+<a name="12/17/2012"></a>
+## 12/17/2012
+
+Venus is running in PCL now...Casper support is coming soon
+
 ### 1 issues closed this week
 
 * [#108](https://api.github.com/repos/venusjs/venus/issues/108) (PR) Add {host} and {port} template variables to the test harness template.
