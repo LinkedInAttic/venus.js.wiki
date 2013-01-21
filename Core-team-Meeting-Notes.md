@@ -35,11 +35,22 @@ Venus 1.0 release has been cut. Code coverage is major feature planned for 1.1.
 
 ### @asakusuma
 
+* Has been working on venusjs.org designs
+
 ### @sethmcl
+
+* Starting work on code coverage
+* New meeting time: Wednesday at 3pm.
 
 ### @ryanone
 
+* Implemented custom routing for static content, needed by inject team.
+* Going to work on simple qunit --> venus conversion guide guide
+* Add JSdoc documentation (seth to open issue)
+
 ### @roelramirez
+
+* Working on styling venusjs.org
 
 <a name="12/17/2012"></a>
 ## 12/17/2012
