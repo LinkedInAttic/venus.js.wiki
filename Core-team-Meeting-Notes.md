@@ -1,3 +1,32 @@
+<a name="1/30/2013"></a>
+## 1/30/2013
+
+Code coverage is well underway. Venusjs.org launching this week.
+
+### seth
+
+* implemented code coverage. still working on formatting reports, should have pull request ready later this week.
+* working on tutorial screencasts
+* working on inject blocker issues
+
+### asa
+
+* Worked on venusjs.org project page
+
+### roel
+
+* Prepping venusjs.org
+
+### anh
+
+* Working on sauce labs integration, exploring options. Prototype by next week.
+
+### @ryan
+
+* QUnit generic documention conversion guide -- took barebones example from qunit site.
+* Will do one for mocha and jasmine.
+* Thinking about whether we could create an auto convert tool for migrating tests to venus.
+
 <a name="1/21/2013"></a>
 ## 1/21/2013
 
