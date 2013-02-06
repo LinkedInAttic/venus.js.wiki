@@ -1,3 +1,28 @@
+<a name="2/6/2013"></a>
+## 2/6/2013
+
+---
+
+### seth
+
+* Added flag to require @venus annotations
+* Worked on venusjs.org project site
+* Added demo mode `venus demo`
+* Created install script for Venus (internal LI)
+
+### roel
+
+* Focused on other projects.
+* Will be out of office until 18th.
+
+### ryan
+* Created some markdown files with annotations to get existing tests written with qunit
+* Worked on JSDoc stuff.
+
+### anh
+
+* Worked on Sauce Labs support. Sent Pull Request. Needs some more design and testing.
+
 <a name="1/30/2013"></a>
 ## 1/30/2013
 
