@@ -1,27 +1,47 @@
 <a name="2/6/2013"></a>
 ## 2/6/2013
 
----
+Sauce Labs integration is almost done! Code coverage merged with master! New demo mode! More below.
+
+### 7 issues closed last week
+
+* [#6](https://api.github.com/repos/venusjs/venus/issues/6) Implement code coverage
+* [#131](https://api.github.com/repos/venusjs/venus/issues/131) Add JSDoc comments: Venus.js
+* [#134](https://api.github.com/repos/venusjs/venus/issues/134) Add flag to require test files to include a @venus annotation
+* [#141](https://api.github.com/repos/venusjs/venus/issues/141) (PR) JSDoc for Venus.js - fixes #131
+* [#139](https://api.github.com/repos/venusjs/venus/issues/139) (PR) Fix for issue #134 -- require @venus annotations in test f
+iles.
+* [#138](https://api.github.com/repos/venusjs/venus/issues/138) (PR) Adding demo mode
+* [#136](https://api.github.com/repos/venusjs/venus/issues/136) (PR) Code coverage implemented, using istanbul.
 
 ### seth
 
-* Added flag to require @venus annotations
+* Added flag to require @venus annotations in test files (inject blocker)
 * Worked on venusjs.org project site
 * Added demo mode `venus demo`
 * Created install script for Venus (internal LI)
+
+Next up: work on making code pass jslint, refactor executor to be more modular
 
 ### roel
 
 * Focused on other projects.
 * Will be out of office until 18th.
 
-### ryan
+Next up: Relax in hawaii for a while :)
+
+### ryan c.
+
 * Created some markdown files with annotations to get existing tests written with qunit
-* Worked on JSDoc stuff.
+* Added JSDoc comments to Venus.js file
+
+Next up: will take a look at polishing up project site
 
 ### anh
 
 * Worked on Sauce Labs support. Sent Pull Request. Needs some more design and testing.
+
+Next up: finish up sauce labs support and get it merged to master!
 
 <a name="1/30/2013"></a>
 ## 1/30/2013
