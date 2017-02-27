@@ -6,4 +6,4 @@ When you are developing a browser-based project in JS, you'll want to create uni
 
 Rather than create an entirely new testing library, we set out to create a tool to make it easier for you to work with an existing library.
 
-Learn more from the [Venus documentation.](http://www.venusjs.org/docs)
+Learn more from the [Venus documentation.](http://venusjs.readthedocs.io/en/latest/)
